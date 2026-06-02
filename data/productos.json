@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "nombre": "Notebook Lenovo",
+    "precio": 450000,
+    "stock": 6
+  },
+  {
+    "id": 2,
+    "nombre": "Mouse Logitech",
+    "precio": 25000,
+    "stock": 16
+  },
+  {
+    "id": 3,
+    "nombre": "Teclado Redragon",
+    "precio": 35000,
+    "stock": 11
+  }
+]

@@ -1,0 +1,163 @@
+/* Estilos generales */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f8;
+    padding: 30px;
+}
+
+.titulo {
+    text-align: center;
+    color: #333;
+    margin-bottom: 30px;
+}
+
+/* Menú de navegación */
+
+.menu {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 25px;
+}
+
+.menu a {
+    text-decoration: none;
+    color: #007bff;
+    font-weight: bold;
+}
+
+/* Contenedor principal */
+
+.contenedor {
+    display: flex;
+    gap: 20px;
+    align-items: flex-start;
+}
+
+.productos-section {
+    flex: 3;
+}
+
+.carrito-section {
+    flex: 1;
+    min-width: 280px;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.carrito-section h2 {
+    margin-bottom: 15px;
+}
+
+/* Productos */
+
+.productos-grid {
+    display: grid;
+    grid-template-columns: repeat(
+        auto-fill,
+        minmax(220px, 1fr)
+    );
+    gap: 15px;
+}
+
+.producto {
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s;
+}
+
+.producto:hover {
+    transform: translateY(-3px);
+}
+
+.producto h3 {
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.producto p {
+    margin-bottom: 8px;
+}
+
+.producto button {
+    width: 100%;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    background-color: #007bff;
+    color: white;
+    cursor: pointer;
+}
+
+.producto button:hover {
+    background-color: #0056b3;
+}
+
+/* Carrito */
+
+#carrito {
+    list-style: none;
+    margin-bottom: 20px;
+}
+
+#carrito li {
+    padding: 8px 0;
+    border-bottom: 1px solid #ddd;
+}
+
+.total-box {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+#btnComprar {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 5px;
+    background-color: #28a745;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+#btnComprar:hover {
+    background-color: #218838;
+}
+
+/* Tablas */
+
+.tabla-container {
+    margin-top: 20px;
+}
+
+table {
+    width: 100%;
+    background: white;
+    border-collapse: collapse;
+}
+
+th,
+td {
+    padding: 10px;
+    text-align: left;
+    border: 1px solid #ddd;
+}
+
+th {
+    color: white;
+    background-color: #007bff;
+}

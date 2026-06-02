@@ -1,0 +1,44 @@
+<h1>Listado de Productos</h1>
+
+<a href="/">
+    Volver al inicio
+</a>
+
+<div class="tabla-container">
+
+    <table>
+
+        <thead>
+
+            <tr>
+                <th>ID</th>
+                <th>Nombre</th>
+                <th>Precio</th>
+                <th>Stock</th>
+            </tr>
+
+        </thead>
+
+        <tbody>
+
+            {{#each productos}}
+
+                <tr>
+
+                    <td>{{this.id}}</td>
+
+                    <td>{{this.nombre}}</td>
+
+                    <td>${{this.precio}}</td>
+
+                    <td>{{this.stock}}</td>
+
+                </tr>
+
+            {{/each}}
+
+        </tbody>
+
+    </table>
+
+</div>

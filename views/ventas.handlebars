@@ -1,0 +1,41 @@
+<h1>Historial de Ventas</h1>
+
+<a href="/">
+    Volver al inicio
+</a>
+
+<div class="tabla-container">
+
+    <table>
+
+        <thead>
+
+            <tr>
+                <th>ID Venta</th>
+                <th>Fecha</th>
+                <th>Cantidad Productos</th>
+            </tr>
+
+        </thead>
+
+        <tbody>
+
+            {{#each ventas}}
+
+                <tr>
+
+                    <td>{{this.id}}</td>
+
+                    <td>{{this.fecha}}</td>
+
+                    <td>{{this.productos.length}}</td>
+
+                </tr>
+
+            {{/each}}
+
+        </tbody>
+
+    </table>
+
+</div>
